@@ -132,7 +132,7 @@ social:
     label: Google Scholar
   - icon: linkedin
     icon_pack: fab
-    link: "https://www.linkedin.com/in/vahanarsenyan/"
+    link: "https://www.linkedin.com/in/vahan-arsenyan-a41390140/"
     label: LinkedIn
   - icon: github
     icon_pack: fab
